@@ -88,7 +88,7 @@ export function ContactModal({ onClose }: ContactModalProps) {
           LET&apos;S BUILD SOMETHING REAL
         </h2>
         <p className="mt-2 text-xs leading-relaxed text-zinc-400 sm:text-sm">
-          Data analytics, web development, AI/ML, or project collaborations with
+          Data analytics, Exploring Data, Building Digital Solutions & Collaborating on Meaningful Projects with
           Vinit Kumar — get in touch.
         </p>
 

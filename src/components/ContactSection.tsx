@@ -69,7 +69,7 @@ export function ContactSection({
                 LET&apos;S BUILD THE NEXT ORIGINAL
               </h2>
               <p className="mt-3 font-serif text-xl italic text-zinc-300 sm:text-2xl">
-                web development, AI/ML, or project collaborations.
+               Exploring Data, Building Digital Solutions & Collaborating on Meaningful Projects.
               </p>
 
               {/* CTA Buttons */}
