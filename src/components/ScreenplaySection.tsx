@@ -60,7 +60,7 @@ export function ScreenplaySection({
           </motion.div>
 
           <div className="relative z-10 grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-8">
-            {/* Column 1: Concise Timeline + Shipped Originals */}
+            {/* Column 1: Timeline + Originals */}
             <div className="space-y-6 lg:col-span-4 lg:border-r lg:border-white/8 lg:pr-6">
               <div>
                 <h3 className="font-mono text-[10px] font-bold tracking-[0.26em] text-zinc-400 uppercase">
@@ -70,20 +70,20 @@ export function ScreenplaySection({
                   <div className="rounded-xl border border-white/8 bg-white/[0.02] p-3.5">
                     <div className="flex items-baseline justify-between gap-2">
                       <h4 className="text-sm font-bold text-white">B.Tech CSE (AI & ML)</h4>
-                      <span className="font-mono text-[10px] text-[#ff525c]">2024–Now</span>
+                      <span className="font-mono text-[10px] text-[#ff525c]">2023–2027</span>
                     </div>
                     <p className="mt-1.5 text-xs leading-relaxed text-zinc-400">
-                      Built Studio (418+ AI actors, 30 DAG workflows), SFX + MCP (506 assets), and Crucible.
+                      Pursuing B.Tech in Computer Science and Engineering (AI & ML) at Maharaja Ranjit Singh Punjab Technical University, Bathinda (2023–2027).
                     </p>
                   </div>
 
                   <div className="rounded-xl border border-white/8 bg-white/[0.02] p-3.5">
                     <div className="flex items-baseline justify-between gap-2">
-                      <h4 className="text-sm font-bold text-white">Full-Stack &amp; 3D Engineer</h4>
-                      <span className="font-mono text-[10px] text-zinc-400">2021–2024</span>
+                      <h4 className="text-sm font-bold text-white">Aspiring Data Analyst</h4>
+                      <span className="font-mono text-[10px] text-zinc-400">2024–2026</span>
                     </div>
                     <p className="mt-1.5 text-xs leading-relaxed text-zinc-400">
-                      Building practical web applications and AI/ML-focused academic projects.
+                      Building data analysis skills through practical work with datasets, analytical tools, dashboards, and real-world problem solving.
                     </p>
                   </div>
                 </div>
@@ -111,28 +111,29 @@ export function ScreenplaySection({
               </div>
             </div>
 
-            {/* Column 2: Core Engineering Pillars (Visual & Compact) */}
+            {/* Column 2: Data Analytics Signature Systems */}
             <div className="space-y-5 lg:col-span-4 lg:border-r lg:border-white/8 lg:pr-6">
               <h3 className="font-mono text-[10px] font-bold tracking-[0.26em] text-zinc-400 uppercase">
                 Signature Systems
               </h3>
+
               <div className="space-y-3">
                 {[
                   {
-                    title: "Zero-Downtime ARM64 Ops",
-                    sub: "Blue/green Docker + Nginx + GHCR on Oracle Cloud.",
+                    title: "Data Analytics & EDA",
+                    sub: "Exploring datasets, identifying patterns, and extracting meaningful insights.",
                   },
                   {
-                    title: "Broadcast -14 LUFS Engine",
-                    sub: "Automated FFmpeg DAG stitcher, ducking & ASS captions.",
+                    title: "SQL & Database Management",
+                    sub: "Working with structured data, SQL queries, and database operations.",
                   },
                   {
-                    title: "Fail-Closed AI Routing",
-                    sub: "Gemini, fal.ai, WaveSpeed & Sarvam with margin guards.",
+                    title: "Data Visualization",
+                    sub: "Building dashboards and visual reports to communicate data insights clearly.",
                   },
                   {
-                    title: "Full-Stack Project Work",
-                    sub: "Instanced meshes & KTX2 compression for mobile + iGPU.",
+                    title: "Python for Data Analysis",
+                    sub: "Learning and applying Python, Pandas, and NumPy for data handling and analysis.",
                   },
                 ].map((h) => (
                   <div
@@ -153,23 +154,22 @@ export function ScreenplaySection({
               <div className="flex items-center gap-2 border-t border-white/8 pt-4 font-mono text-[10px] text-zinc-400">
                 <Layers className="h-3.5 w-3.5 shrink-0 text-[#E50914]" />
                 <span className="truncate">
-                  TS · Next.js · Three.js · FFmpeg · Postgres · Cloudflare
+                  Python · SQL · Excel · Pandas · NumPy · Power BI
                 </span>
               </div>
             </div>
 
-            {/* Column 3: Editorial Serif Sidebar + Uncommon Radial Arc Stat Rings */}
+            {/* Column 3: Resume Sidebar + Stats */}
             <div className="flex flex-col justify-between lg:col-span-4">
               <div>
                 <h2 className="font-serif text-4xl leading-[1.04] text-white sm:text-[2.85rem]">
                   Every episode, <span className="italic text-zinc-300">on one page.</span>
                 </h2>
                 <p className="mt-3 text-xs leading-relaxed text-zinc-400 sm:text-sm">
-                  {PORTFOLIO_OWNER.fullName}&apos;s full engineering dossier — inspect inline or
-                  export a clean 1-page PDF directly from your browser.
+                  {PORTFOLIO_OWNER.fullName}&apos;s professional portfolio and project journey — inspect inline or export a clean 1-page PDF directly from your browser.
                 </p>
 
-                {/* Primary Cream/White + Dark Action Buttons (matches frame_4) */}
+                {/* Resume Action Buttons */}
                 <div className="mt-6 flex flex-col gap-2.5">
                   <button
                     type="button"
@@ -190,7 +190,7 @@ export function ScreenplaySection({
                 </div>
               </div>
 
-              {/* Uncommon Animated SVG Radial Arc Rings instead of plain number boxes */}
+              {/* Existing Animated Stat Rings */}
               <div className="mt-7 grid grid-cols-3 gap-2.5">
                 <RadialStatRing
                   value={6}

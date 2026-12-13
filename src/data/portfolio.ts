@@ -92,7 +92,7 @@ export const PORTFOLIO_OWNER = {
   roleLine: "DATA ANALYST · B.TECH CSE (AI & ML)",
   location: "Bathinda, Punjab",
   eraBadge: "AI · ML",
-  yearsLabel: "B.Tech · 2027",
+  yearsLabel: "B.Tech · 2023-2027",
   email: "vinitrajput4143@gmail.com",
   portraitPath: "/portrait-cinema.webp",
   avatarPath: "/avatar-main.webp",
