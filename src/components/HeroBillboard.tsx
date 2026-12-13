@@ -48,7 +48,7 @@ export function HeroBillboard({
       />
 
       <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-5 sm:px-8 lg:grid-cols-12 lg:gap-6">
-        {/* Left: Series Metadata, Title & Primary CTAs */}
+        {/* Left: Brand Metadata, Title & Primary CTAs */}
         <motion.div
           style={{ y: textY }}
           initial={{ opacity: 0, y: 22 }}
@@ -56,17 +56,17 @@ export function HeroBillboard({
           transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
           className="lg:col-span-7"
         >
-          {/* A SERIES + Active Profile Badge */}
+          {/* VINIT QUANTIX + Active Profile Badge */}
           <div className="flex flex-wrap items-center gap-3">
             <div className="inline-flex items-center gap-2">
-              <span className="font-display text-2xl leading-none text-[#E50914]">
-                {PORTFOLIO_OWNER.brandInitial}
-              </span>
-              <span className="font-mono text-[11px] font-semibold tracking-[0.38em] text-zinc-300 uppercase">
-                SERIES
+              <span className="font-display text-sm font-bold tracking-[0.12em] sm:text-base">
+                <span className="text-[#E50914]">VINIT</span>{" "}
+                <span className="text-white">QUANTIX</span>
               </span>
             </div>
+
             <span className="h-3.5 w-px bg-white/15" />
+
             <span className="rounded-full border border-white/12 bg-white/[0.04] px-3 py-0.5 font-mono text-[10px] tracking-[0.14em] text-zinc-300 uppercase">
               {activeProfile.name} Cut
             </span>
@@ -76,6 +76,7 @@ export function HeroBillboard({
           <h1 className="title-luminous mt-3 font-display text-[clamp(4.4rem,10.5vw,7.8rem)] leading-[0.86] tracking-[0.04em]">
             {PORTFOLIO_OWNER.firstName}
           </h1>
+
           <p className="mt-1 font-mono text-xs font-bold tracking-[0.44em] text-[#E50914] sm:text-sm">
             {PORTFOLIO_OWNER.seriesSubtitle}
           </p>
@@ -85,10 +86,19 @@ export function HeroBillboard({
             <span className="rounded border border-[#E50914]/50 bg-[#E50914]/15 px-2 py-0.5 font-mono text-[10px] font-bold text-[#ff5660]">
               {PORTFOLIO_OWNER.eraBadge}
             </span>
-            <span className="font-mono text-[11px] text-zinc-300">{PORTFOLIO_OWNER.yearsLabel}</span>
+
+            <span className="font-mono text-[11px] text-zinc-300">
+              {PORTFOLIO_OWNER.yearsLabel}
+            </span>
+
             <span className="text-zinc-600">•</span>
-            <span className="font-mono text-[11px]">{ORIGINALS.length} Originals</span>
+
+            <span className="font-mono text-[11px]">
+              {ORIGINALS.length} Originals
+            </span>
+
             <span className="text-zinc-600">•</span>
+
             <span className="inline-flex items-center gap-1 text-[11px] text-zinc-300">
               <MapPin className="h-3 w-3 text-[#E50914]" />
               {PORTFOLIO_OWNER.location}
@@ -157,7 +167,9 @@ export function HeroBillboard({
               <div className="flex items-center gap-3">
                 <LufsMeter />
                 <div>
-                  <div className="font-mono text-xs font-bold text-white">-14 LUFS</div>
+                  <div className="font-mono text-xs font-bold text-white">
+                    -14 LUFS
+                  </div>
                   <div className="font-mono text-[9px] tracking-[0.16em] text-zinc-400 uppercase">
                     VINIT QUANTIX
                   </div>
@@ -176,6 +188,7 @@ export function HeroBillboard({
                   <RollingNumber value={506} suffix="+" /> SFX
                 </span>
               </div>
+
               <p className="mt-0.5 font-mono text-[9px] tracking-[0.16em] text-zinc-400 uppercase">
                 Zero-Auth MCP Live
               </p>

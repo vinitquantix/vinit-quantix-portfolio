@@ -97,7 +97,8 @@ export function TopNavbar({
               {PORTFOLIO_OWNER.brandInitial}
             </span>
             <span className="font-mono text-[10px] font-semibold tracking-[0.34em] text-zinc-200 uppercase">
-              SERIES
+              <span className="text-red-500">VINIT</span>{" "}
+<span className="text-white">QUANTIX</span>
             </span>
           </button>
 

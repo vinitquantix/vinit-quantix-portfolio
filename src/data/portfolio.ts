@@ -173,7 +173,7 @@ export const CONTINUE_EPISODES: EpisodeCard[] = [
     id: "ep-03",
     number: "EPISODE 03",
     title: "SKILL UNIVERSE",
-    subtitle: "3 Genres • Frontend, Backend & AI/ML",
+    subtitle: "3 Categories • Data Analytics, Web Development & Tools",
     targetSection: "skills",
     watermark: "{ }",
     gradient: "from-sky-500/45 via-slate-900/85 to-[#111118]",
@@ -230,23 +230,52 @@ export const SCREENPLAY_DATA = {
 };
 
 export const SKILL_GENRES: SkillGenre[] = [
-  { id: "frontend", label: "FRONTEND DEVELOPMENT", subtitle: "Web interfaces & responsive design", summary: "Frontend tools used across portfolio and academic projects.", skills: [
-    { code: "RE", name: "React.js", primary: true, proof: "Used in Viksit Healthcare Technologies project.", level: "Project Experience" },
-    { code: "TW", name: "Tailwind CSS", proof: "Used for responsive UI styling.", level: "Project Experience" },
-    { code: "JS", name: "JavaScript", primary: true, proof: "Used across web application projects.", level: "Project Experience" },
-    { code: "HT", name: "HTML & CSS", proof: "Used to build web interfaces.", level: "Project Experience" },
-  ]},
-  { id: "backend", label: "BACKEND DEVELOPMENT", subtitle: "APIs, servers & real-time features", summary: "Backend technologies used in application development.", skills: [
-    { code: "ND", name: "Node.js", primary: true, proof: "Backend runtime used in project work.", level: "Project Experience" },
-    { code: "EX", name: "Express.js", proof: "Used to build backend APIs.", level: "Project Experience" },
-    { code: "SO", name: "Socket.IO", proof: "Used in the Watch Together real-time collaboration project.", level: "Project Experience" },
-    { code: "JS", name: "JSON Data Storage", proof: "Used for local file-based persistence in Viksit Healthcare.", level: "Project Experience" },
-  ]},
-  { id: "ai-data", label: "AI, ML & DATA", subtitle: "Data-driven application projects", summary: "AI/ML and data visualization topics reflected in project work.", skills: [
-    { code: "PY", name: "Python", proof: "Used for learning and AI/ML project work.", level: "Learning / Project Work" },
-    { code: "LR", name: "Logistic Regression", proof: "Used in the Ayu-Net project.", level: "Project Experience" },
-    { code: "CH", name: "Chart.js", proof: "Used for dashboard visualizations in Ayu-Net.", level: "Project Experience" },
-  ]},
+  {
+    id: "data-analytics",
+    label: "DATA ANALYTICS",
+    subtitle: "Data insights & visualization",
+    summary: "Analytics concepts and tools for exploring, preparing, and presenting data.",
+    skills: [
+      { code: "EX", name: "Microsoft Excel", proof: "Spreadsheet analysis and data handling — learning focus.", level: "Learning / Familiarity" },
+      { code: "SQ", name: "SQL", proof: "Querying and working with structured data — learning focus.", level: "Learning / Familiarity" },
+      { code: "PY", name: "Python", proof: "Python used in academic and machine-learning project work.", level: "Learning / Project Work" },
+      { code: "PD", name: "Pandas", proof: "Python library for data manipulation — learning focus.", level: "Learning / Familiarity" },
+      { code: "NP", name: "NumPy", proof: "Numerical computing with Python — learning focus.", level: "Learning / Familiarity" },
+      { code: "BI", name: "Power BI", proof: "Business intelligence and reporting — learning focus.", level: "Learning / Familiarity" },
+      { code: "ST", name: "Statistics", proof: "Statistical foundations for understanding data — learning focus.", level: "Learning" },
+      { code: "ED", name: "Exploratory Data Analysis", proof: "Exploring datasets to identify patterns — learning focus.", level: "Learning" },
+      { code: "CH", name: "Chart.js", proof: "Used for dashboard visualizations in the Ayu-Net project.", level: "Project Experience" },
+    ],
+  },
+  {
+    id: "web-development",
+    label: "WEB DEVELOPMENT",
+    subtitle: "Web interfaces & application development",
+    summary: "Web technologies used across portfolio and academic application projects.",
+    skills: [
+      { code: "HT", name: "HTML & CSS", proof: "Used to build web interfaces.", level: "Project Experience" },
+      { code: "JS", name: "JavaScript", proof: "Used across web application projects.", level: "Project Experience" },
+      { code: "RE", name: "React.js", proof: "Used in Viksit Healthcare Technologies and portfolio work.", level: "Project Experience" },
+      { code: "TW", name: "Tailwind CSS", proof: "Used for responsive UI styling.", level: "Project Experience" },
+      { code: "ND", name: "Node.js", proof: "Backend runtime used in project work.", level: "Project Experience" },
+      { code: "EX", name: "Express.js", proof: "Used to build backend APIs.", level: "Project Experience" },
+      { code: "SO", name: "Socket.IO", proof: "Used in the Watch Together real-time collaboration project.", level: "Project Experience" },
+    ],
+  },
+  {
+    id: "other-tools",
+    label: "OTHER TOOLS",
+    subtitle: "Tools & platforms",
+    summary: "Development environments, databases, and platforms used for learning and project work.",
+    skills: [
+      { code: "MY", name: "MySQL", proof: "Relational database platform — learning focus.", level: "Learning / Familiarity" },
+      { code: "JN", name: "Jupyter Notebook", proof: "Notebook environment for Python practice — learning focus.", level: "Learning / Familiarity" },
+      { code: "GC", name: "Google Colab", proof: "Cloud notebook environment for Python practice — learning focus.", level: "Learning / Familiarity" },
+      { code: "VS", name: "VS Code", proof: "Used as the code editor for development work.", level: "Project Experience" },
+      { code: "GT", name: "Git", proof: "Version control tool used with project repositories.", level: "Familiarity" },
+      { code: "GH", name: "GitHub", proof: "Used to host and manage portfolio project code.", level: "Project Experience" },
+    ],
+  },
 ];
 
 export const ORIGINALS: OriginalProject[] = [
